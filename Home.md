@@ -17,15 +17,15 @@ or you can directly select those bands by check mark on _'Do you want to select 
 5. Decide do you wants to open the output or not (By marking on _"Do you want to open output in QGIS Interface?"_). 
 6. Click on __"Run Clustering"__ button.
 ### FOR Version >= 1.0.0 follow below steps:
-1. Launch the tool via the MAS Raster Processing toolbar or the Raster menu—all loaded raster layers in QGIS will automatically appear in the input list table. 
-2. Add additional rasters by clicking "Browse..." to select multiple files at once, or use the "Remove from List" button to remove unwanted entries. 
-3. Click anywhere on the "Select" or "Raster Name" columns to select/deselect rasters for batch processing, or use "Select All/Unselect All" for quick selection. 
-4. Click on the "Output File Name" column to edit output names for each raster as needed. 
-5. Select bands for processing: click "..." in the "Selected Bands" column or highlight a row and click "Select Bands" button to open the band selection window where you can check/uncheck individual bands. 
-6. Optionally set the output folder or check "Save output same as input folder?" to save outputs next to their source files. 
-7. Select your preferred clustering method (K-means or ISODATA) and adjust parameters such as number of clusters. 
-8. Check "Open the output in QGIS" if you want results loaded automatically after processing. 
-9. Click "Run Classification" to process all selected rasters in batch—a progress bar will display processing status and completion messages will show when finished.
+1. Launch the tool via the __MAS Raster Processing__ toolbar or the __Raster__ menu—all loaded raster layers in QGIS will automatically appear in the input list table. 
+2. Add additional rasters by clicking "__Browse...__" to select multiple files at once, or use the "__Remove from List__" button to remove unwanted entries. 
+3. Click anywhere on the "__Select__" or "__Raster Name__" columns to select/deselect rasters for batch processing, or use "__Select All/Unselect All__" for quick selection. 
+4. Click on the "__Output File Name__" column to edit output names for each raster as needed. 
+5. Select bands for processing: click "__...__" in the "__Selected Bands__" column or highlight a row and click "__Select Bands__" button to open the band selection window where you can __check/uncheck__ individual bands. 
+6. Optionally set the output folder or check "__Save output same as input folder?__" to save outputs next to their source files. 
+7. Select your preferred clustering method (__K-means or ISODATA__) and adjust parameters such as number of clusters. 
+8. Check "__Open the output in QGIS__" if you want results loaded automatically after processing. 
+9. Click "__Run Classification__" to process all selected rasters in batch—a progress bar will display processing status and completion messages will show when finished.
 
 ### 
 ** **Note:** After installation make sure the following points; 
