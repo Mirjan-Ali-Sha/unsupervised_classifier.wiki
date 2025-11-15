@@ -77,7 +77,7 @@ import numpy, sklearn
 print(numpy.__version__)
 print(sklearn.__version__)
 ```
-OPTIONAL:
+**OPTIONAL:**
 ```
 import scipy
 print(scipy.__version__)
