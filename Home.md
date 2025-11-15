@@ -20,3 +20,54 @@ or you can directly select those bands by check mark on _'Do you want to select 
 ** **Note:** After installation make sure the following points; 
 1. Check Mark the Installed plugins (under 'Manage and Install Plugins...' menu) 
 2. Check Mark 'MAS Raster Processing' toolbar (by right click on toolbar).
+
+## Errors or Warnings [Solution]:
+```
+WARNING    AttributeError: _ARRAY_API not found
+```
+Solution: It happens because of a version compatibility issue. You can follow bellow steps;
+Recommended & Compatible Versions (2025):
+1. Python: 3.9, 3.10 or 3.11 (these are best supported by current QGIS and scikit-learn)​
+2. NumPy: 1.22.0 up to 1.24.x (or higher if compatible with your QGIS/Python)
+3. SciPy: 1.8.0 or higher (optional for most scikit-learn clustering)
+4. scikit-learn: 1.2.x up to 1.7.x (matches NumPy 1.22+ and Python 3.10+/3.11)​
+
+Installation Order:
+1. First, install/upgrade `NumPy` (as scikit-learn needs compiled C-extensions from the installed NumPy version).
+2. Then, install/upgrade `scikit-learn`.
+3. Optionally, upgrade `SciPy` (do this before scikit-learn if you use it extensively).
+
+## How to Install (in QGIS Python Console/OSGeo4W Shell):
+1. Upgrade pip (optional but recommended):
+```
+python -m pip install --upgrade pip
+```
+2. Install/Upgrade NumPy:
+```
+python -m pip install --upgrade numpy==1.23.5
+```
+*. This is a safe version for Python 3.9+/3.10/3.11 and modern scikit-learn.
+3.  Install/Upgrade scikit-learn:
+```
+python -m pip install --upgrade scikit-learn==1.2.2
+```
+*. Matches well with NumPy 1.22+ and Python 3.9+/3.10+/3.11.
+4. (Optional) Install/Upgrade SciPy:
+```
+python -m pip install --upgrade scipy==1.9.3
+```
+*. Not strictly required for most sklearn clustering, but useful in workflows using it.
+### Verify installation with:
+```
+python
+```
+```
+import numpy, sklearn
+print(numpy.__version__)
+print(sklearn.__version__)
+```
+OPTIONAL:
+```
+import scipy
+print(scipy.__version__)
+```
