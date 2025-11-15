@@ -7,7 +7,7 @@ This plugin provides an easy-to-use interface for loading satellite images and s
 3. __Seamless Integration:__ Directly integrates with QGIS, allowing for easy access and visualization of classification results. 
 4. __Flexible:__ Handles different types of satellite images and provides robust classification results. 
 This plugin is ideal for remote sensing professionals, GIS analysts, and researchers looking to perform efficient and accurate unsupervised classification of satellite imagery within the QGIS environment. 
-### To use this Tool follow the below steps: 
+## To use this Tool follow the below steps: 
 1. Click on the tool or chose __"Raster"__ menu --> __"MAS Raster Processing"__ menu item --> __"Unsupervised Classifier"__ option. 
 2. Select 'Stack Image' or Image as Input and select output file name. 
 3. Select clustering method. 
@@ -15,7 +15,18 @@ This plugin is ideal for remote sensing professionals, GIS analysts, and researc
 _'Number of Bands:'_ give you total number of bands, If you decrease it then it will remove that no of bands from process the clustering. 
 or you can directly select those bands by check mark on _'Do you want to select available bands?'_ 
 5. Decide do you wants to open the output or not (By marking on _"Do you want to open output in QGIS Interface?"_). 
-6. Click on __"Run Clustering"__ button. 
+6. Click on __"Run Clustering"__ button.
+### FOR Version >= 1.0.0 follow below steps:
+1. Launch the tool via the MAS Raster Processing toolbar or the Raster menu—all loaded raster layers in QGIS will automatically appear in the input list table. 
+2. Add additional rasters by clicking "Browse..." to select multiple files at once, or use the "Remove from List" button to remove unwanted entries. 
+3. Click anywhere on the "Select" or "Raster Name" columns to select/deselect rasters for batch processing, or use "Select All/Unselect All" for quick selection. 
+4. Click on the "Output File Name" column to edit output names for each raster as needed. 
+5. Select bands for processing: click "..." in the "Selected Bands" column or highlight a row and click "Select Bands" button to open the band selection window where you can check/uncheck individual bands. 
+6. Optionally set the output folder or check "Save output same as input folder?" to save outputs next to their source files. 
+7. Select your preferred clustering method (K-means or ISODATA) and adjust parameters such as number of clusters. 
+8. Check "Open the output in QGIS" if you want results loaded automatically after processing. 
+9. Click "Run Classification" to process all selected rasters in batch—a progress bar will display processing status and completion messages will show when finished.
+
 ### 
 ** **Note:** After installation make sure the following points; 
 1. Check Mark the Installed plugins (under 'Manage and Install Plugins...' menu) 
@@ -46,17 +57,17 @@ python -m pip install --upgrade pip
 ```
 python -m pip install --upgrade numpy==1.23.5
 ```
-*. This is a safe version for Python 3.9+/3.10/3.11 and modern scikit-learn.
+* This is a safe version for Python 3.9+/3.10/3.11 and modern scikit-learn.
 3.  Install/Upgrade scikit-learn:
 ```
 python -m pip install --upgrade scikit-learn==1.2.2
 ```
-*. Matches well with NumPy 1.22+ and Python 3.9+/3.10+/3.11.
+* Matches well with NumPy 1.22+ and Python 3.9+/3.10+/3.11.
 4. (Optional) Install/Upgrade SciPy:
 ```
 python -m pip install --upgrade scipy==1.9.3
 ```
-*. Not strictly required for most sklearn clustering, but useful in workflows using it.
+* Not strictly required for most sklearn clustering, but useful in workflows using it.
 ### Verify installation with:
 ```
 python
