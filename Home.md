@@ -37,7 +37,7 @@ Installation Order:
 2. Then, install/upgrade `scikit-learn`.
 3. Optionally, upgrade `SciPy` (do this before scikit-learn if you use it extensively).
 
-## How to Install (in QGIS Python Console/OSGeo4W Shell):
+## How to Install (in OSGeo4W Shell or Go to your QGIS bin PATH in terminal):
 1. Upgrade pip (optional but recommended):
 ```
 python -m pip install --upgrade pip
