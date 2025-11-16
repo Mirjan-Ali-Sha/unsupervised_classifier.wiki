@@ -27,6 +27,18 @@ or you can directly select those bands by check mark on _'Do you want to select 
 8. Check "__Open the output in QGIS__" if you want results loaded automatically after processing. 
 9. Click "__Run Classification__" to process all selected rasters in batch—a progress bar will display processing status and completion messages will show when finished.
 
+---
+## 📹 Video Tutorials
+
+<div align="center">
+
+### Classify a Raster Data or a satellite image:
+<img src="https://github.com/Mirjan-Ali-Sha/unsupervised_classifier/blob/main/assets/Unsupervised_Classifier.gif" width="750" alt="Installation Tutorial"/>
+
+*Learn how to classify a Raster Data or a satellite image*
+
+</div>
+
 ### 
 ** **Note:** After installation make sure the following points; 
 1. Check Mark the Installed plugins (under 'Manage and Install Plugins...' menu) 
